@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"A100Star",
 			"Amire80",
 			"Guycn2",
 			"Jack Phoenix",
@@ -70,7 +71,7 @@
 	"comments-links-are-forbidden": "אין להוסיף קישורים חיצוניים בתגובות!",
 	"comments-is-spam": "טקסט מסוים בתגובה שלך זוהה כספאם.",
 	"comments-missing-text": "תגובות לא יכולות להיות ריקות.",
-	"comments-ignore-item": "<a href=\"$1\">$2</a> ב־$3 <a href=\"$4\">(ביטול חסימה)</a>",
+	"comments-ignore-item": "[[User:$1|$1]] — תאריך החסימה: $2 ([[Special:CommentIgnoreList/$1|ביטול חסימה]])",
 	"comments-ignore-no-users": "אין משתמשים חסומים כרגע.",
 	"comments-ignore-remove-message": "האם ברצונך באמת לבטל את החסימה של התגובות של <b>$1</b>?",
 	"comments-ignore-unblock": "ביטול חסימה",
