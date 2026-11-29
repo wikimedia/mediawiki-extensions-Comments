@@ -14,9 +14,12 @@ class CommentDeleteAPI extends MediaWiki\Api\ApiBase {
 			( $user->isAllowed( 'comment-delete-own' ) && $comment->isOwner( $user ) )
 		);
 
-		// Blocked users cannot delete comments, and neither can unprivileged ones.
+		// Blocked users cannot delete comments unless they are otherwise authorized.
 		if ( $user->getBlock() && !$userCheck ) {
 			$this->dieBlocked( $user->getBlock() );
+		}
+		if ( !$userCheck ) {
+			$this->dieWithError( 'comments-delete-permissiondenied' );
 		}
 
 		$comment->delete();

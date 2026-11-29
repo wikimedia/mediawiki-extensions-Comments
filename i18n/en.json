@@ -99,5 +99,6 @@
 	"right-comment-delete-own": "Delete own comments",
 	"action-comment-edit-own": "edit own comments",
 	"right-comment-edit-own": "Edit own comments",
-	"comments-edit-permissiondenied": "You do not have permission to edit this comment."
+	"comments-edit-permissiondenied": "You do not have permission to edit this comment.",
+	"comments-delete-permissiondenied": "You do not have permission to delete this comment."
 }
