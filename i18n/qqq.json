@@ -107,5 +107,6 @@
 	"right-comment-delete-own": "{{doc-right|comment-delete-own}}",
 	"action-comment-edit-own": "De facto '''unused''' and will never be shown to the end-user in any case!\n\n{{doc-action|comment-edit-own}}",
 	"right-comment-edit-own": "{{doc-right|comment-edit-own}}",
-	"comments-edit-permissiondenied": "Error message shown to users who do not have permission to edit a comment."
+	"comments-edit-permissiondenied": "Error message shown to users who do not have permission to edit a comment.",
+	"comments-delete-permissiondenied": "Error message shown to users who do not have permission to delete a comment."
 }
