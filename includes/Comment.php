@@ -491,8 +491,6 @@ class Comment extends ContextSource {
 			return;
 		}
 
-		$stats = MediaWikiServices::getInstance()->getStatsdDataFactory();
-
 		if ( $overallMentionsCount > $wgEchoMaxMentionsCount ) {
 			if ( $wgEchoMentionStatusNotifications ) {
 				EchoEvent::create( [
@@ -506,7 +504,6 @@ class Comment extends ContextSource {
 					],
 					'agent' => $agent,
 				] );
-				$stats->increment( 'echo.event.mention.notification.failure-too-many' );
 			}
 			return;
 		}
@@ -542,7 +539,6 @@ class Comment extends ContextSource {
 					],
 					'agent' => $agent,
 				] );
-				$stats->increment( 'echo.event.mention.notification.success' );
 			}
 
 			// TODO batch?
@@ -560,7 +556,6 @@ class Comment extends ContextSource {
 					],
 					'agent' => $agent,
 				] );
-				$stats->increment( 'echo.event.mention.notification.failure-user-anonymous' );
 			}
 
 			// TODO batch?
@@ -578,7 +573,6 @@ class Comment extends ContextSource {
 					],
 					'agent' => $agent,
 				] );
-				$stats->increment( 'echo.event.mention.notification.failure-user-unknown' );
 			}
 		}
 	}
