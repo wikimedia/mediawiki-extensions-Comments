@@ -6,7 +6,8 @@
 			"Geitost",
 			"Gerry",
 			"Kghbln",
-			"Metalhead64"
+			"Metalhead64",
+			"Jack Phoenix"
 		]
 	},
 	"apihelp-commentblock-summary": "Die commentblock-API erlaubt das Sperren eines Benutzers, von dem der Kommentar stammt, nach dem Ausfüllen der folgenden Parameter: CommentID.",
