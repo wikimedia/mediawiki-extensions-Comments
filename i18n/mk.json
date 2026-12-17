@@ -100,5 +100,6 @@
 	"right-comment-delete-own": "Бришење на сопствени коментари",
 	"action-comment-edit-own": "уредување на сопствени коментари",
 	"right-comment-edit-own": "Уредување на сопствени коментари",
-	"comments-edit-permissiondenied": "Немате дозвола да го уредите коментаров."
+	"comments-edit-permissiondenied": "Немате дозвола да го уредите коментаров.",
+	"comments-delete-permissiondenied": "Немате дозвола да го избришете коментаров."
 }
