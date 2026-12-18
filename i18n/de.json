@@ -6,7 +6,8 @@
 			"Geitost",
 			"Gerry",
 			"Kghbln",
-			"Metalhead64"
+			"Metalhead64",
+			"Jack Phoenix"
 		]
 	},
 	"apihelp-commentblock-summary": "Die commentblock-API erlaubt das Sperren eines Benutzers, von dem der Kommentar stammt, nach dem Ausfüllen der folgenden Parameter: CommentID.",
@@ -103,5 +104,6 @@
 	"right-comment-delete-own": "Eigene Kommentare löschen",
 	"action-comment-edit-own": "eigene Kommentare bearbeiten",
 	"right-comment-edit-own": "Eigene Kommentare bearbeiten",
-	"comments-edit-permissiondenied": "Du hast nicht die Berechtigung, diesen Kommentar zu bearbeiten."
+	"comments-edit-permissiondenied": "Du hast nicht die Berechtigung, diesen Kommentar zu bearbeiten.",
+	"comments-delete-permissiondenied": "Du hast keine Berechtigung, diesen Kommentar zu löschen."
 }

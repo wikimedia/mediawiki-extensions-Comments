@@ -101,5 +101,6 @@
 	"right-comment-delete-own": "Eliminar os comentarios propios",
 	"action-comment-edit-own": "editar os comentarios propios",
 	"right-comment-edit-own": "Editar os comentarios propios",
-	"comments-edit-permissiondenied": "Non tes permisos para editar este comentario."
+	"comments-edit-permissiondenied": "Non tes permisos para editar este comentario.",
+	"comments-delete-permissiondenied": "Non tes permisos para eliminar este comentario."
 }

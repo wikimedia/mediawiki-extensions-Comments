@@ -13,7 +13,8 @@
 			"TianyinLee",
 			"Yfdyh000",
 			"佛壁灯",
-			"铁桶"
+			"铁桶",
+			"Jack Phoenix"
 		]
 	},
 	"apihelp-commentblock-summary": "评论封禁API允许封禁用户的评论权，它在填写以下参数后出现：评论ID。",
@@ -110,5 +111,6 @@
 	"right-comment-delete-own": "删除自己的评论",
 	"action-comment-edit-own": "编辑自己的评论",
 	"right-comment-edit-own": "编辑自己的评论",
-	"comments-edit-permissiondenied": "您没有权限编辑此评论。"
+	"comments-edit-permissiondenied": "您没有权限编辑此评论。",
+	"comments-delete-permissiondenied": "您没有权限删除此评论。"
 }

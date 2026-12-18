@@ -98,5 +98,6 @@
 	"right-comment-delete-own": "Tirtir faallooyinkaaga",
 	"action-comment-edit-own": "Wax ka beddel faallooyinkaaga",
 	"right-comment-edit-own": "Wax ka beddel faallooyinkaaga",
-	"comments-edit-permissiondenied": "Ma haysatid oggolaansho aad ku wax ka beddesho faalladan."
+	"comments-edit-permissiondenied": "Ma haysatid oggolaansho aad ku wax ka beddesho faalladan.",
+	"comments-delete-permissiondenied": "Ma lihid oggolaansho aad ku tirtirto faalladan."
 }
