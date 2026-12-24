@@ -105,5 +105,6 @@
 	"right-comment-delete-own": "자신의 댓글 삭제",
 	"action-comment-edit-own": "자신의 댓글 편집",
 	"right-comment-edit-own": "자신의 댓글 편집",
-	"comments-edit-permissiondenied": "이 댓글을 편집할 권한이 없습니다."
+	"comments-edit-permissiondenied": "이 댓글을 편집할 권한이 없습니다.",
+	"comments-delete-permissiondenied": "이 댓글을 삭제할 권한이 없습니다."
 }

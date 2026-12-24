@@ -104,5 +104,6 @@
 	"right-comment-delete-own": "Eigene Kommentare löschen",
 	"action-comment-edit-own": "eigene Kommentare bearbeiten",
 	"right-comment-edit-own": "Eigene Kommentare bearbeiten",
-	"comments-edit-permissiondenied": "Du hast nicht die Berechtigung, diesen Kommentar zu bearbeiten."
+	"comments-edit-permissiondenied": "Du hast nicht die Berechtigung, diesen Kommentar zu bearbeiten.",
+	"comments-delete-permissiondenied": "Du hast keine Berechtigung, diesen Kommentar zu löschen."
 }
